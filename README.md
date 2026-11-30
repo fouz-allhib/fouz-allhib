@@ -23,7 +23,7 @@ Financial modeling and forecasting, cash flow modeling, ECL and credit risk mode
 
 ## Education
 
-Bachelor in Finance, Shaqra University (First Class Honors, 2024). CMA CME1 certificate. Affiliate member of SOCPA.
+Bachelor in Finance, Shaqra University (First Class Honors, 2024). Capital Market Authority CME1 certificate. Affiliate member of SOCPA.
 
 ## Contact
 
